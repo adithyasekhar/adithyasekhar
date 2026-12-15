@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t">
-<title id="t">Adithya S. Gummadi: AI / ML PhD Researcher  ·  Enterprise HR Data &amp; Workday Engineer</title>
+<title id="t">Adithya S. Gummadi: PhD Student in Artificial Intelligence  ·  Machine Learning &amp; LLM Agents</title>
 <style>
   .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
   .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -22,7 +22,7 @@
 
   <text x="40" y="56" class="mono" font-size="13" letter-spacing="1.5" fill="#A39E93">~/ADITHYASEKHAR</text>
   <text x="40" y="128" class="sans in" font-size="58" font-weight="700" letter-spacing="-1.5" fill="#F2EFE8" style="animation-delay:.1s">Adithya S. Gummadi</text>
-  <text x="40" y="172" class="sans in" font-size="22" font-weight="500" fill="#F0B44C" style="animation-delay:.3s">AI / ML PhD Researcher  ·  Enterprise HR Data &amp; Workday Engineer</text>
+  <text x="40" y="172" class="sans in" font-size="22" font-weight="500" fill="#F0B44C" style="animation-delay:.3s">PhD Student in Artificial Intelligence  ·  Machine Learning &amp; LLM Agents</text>
   <text x="40" y="212" class="sans in" font-size="18" fill="#A39E93" style="animation-delay:.5s">I turn messy human data into models people can trust.</text>
   <g class="in" style="animation-delay:.7s">
     <rect x="40" y="238" width="373.28000000000003" height="32" rx="16" fill="none" stroke="#2A261F"/>
