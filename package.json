@@ -1,0 +1,11 @@
+{
+  "name": "adithyasekhar-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

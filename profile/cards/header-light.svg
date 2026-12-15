@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t">
+<title id="t">Adithya S. Gummadi: AI / ML PhD Researcher  ·  Enterprise HR Data &amp; Workday Engineer</title>
+<style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  .in { opacity: 0; animation: in .6s cubic-bezier(.2,.7,.2,1) forwards; }
+  @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  
+  .flowline { animation: flow 1.6s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset: -24; } }
+  .packet { opacity: 0; animation: travel 3.5s ease-in-out infinite; }
+  @keyframes travel { 0% { opacity: 0; transform: translateX(0); } 10% { opacity: 1; } 45% { opacity: 1; transform: translateX(var(--d)); } 55%,100% { opacity: 0; transform: translateX(var(--d)); } }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 60px 254px; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+    .in, .pop, .grow, .type { opacity: 1 !important; transform: none !important; }
+    .packet { opacity: 0 !important; }
+  }
+</style>
+<rect x="0.5" y="0.5" width="1279" height="419" rx="14" fill="#FBFAF7" stroke="#E7E2D8"/>
+
+  <text x="40" y="56" class="mono" font-size="13" letter-spacing="1.5" fill="#6B655B">~/ADITHYASEKHAR</text>
+  <text x="40" y="128" class="sans in" font-size="58" font-weight="700" letter-spacing="-1.5" fill="#1A1814" style="animation-delay:.1s">Adithya S. Gummadi</text>
+  <text x="40" y="172" class="sans in" font-size="22" font-weight="500" fill="#B7701A" style="animation-delay:.3s">AI / ML PhD Researcher  ·  Enterprise HR Data &amp; Workday Engineer</text>
+  <text x="40" y="212" class="sans in" font-size="18" fill="#6B655B" style="animation-delay:.5s">I turn messy human data into models people can trust.</text>
+  <g class="in" style="animation-delay:.7s">
+    <rect x="40" y="238" width="373.28000000000003" height="32" rx="16" fill="none" stroke="#E7E2D8"/>
+    <circle class="pulse" cx="60" cy="254" r="5" fill="#2F855A"/>
+    <text x="74" y="259" class="sans" font-size="14" fill="#1A1814">Open to AI · data science · research roles</text>
+  </g>
+  <line x1="40" y1="296" x2="1240" y2="296" stroke="#E7E2D8"/>
+  <g class="in" style="animation-delay:0.9s">
+      <rect x="40" y="318" width="196" height="48" rx="10" fill="#EFEBE3" stroke="#E7E2D8"/>
+      <text x="56" y="348" class="mono" font-size="12" fill="#6B655B">01</text>
+      <text x="84" y="348" class="sans" font-size="15" font-weight="600" fill="#1A1814">Survey data</text>
+    </g><line x1="240" y1="342" x2="287" y2="342" stroke="#E7E2D8" stroke-width="2"/>
+      <line class="flowline" x1="240" y1="342" x2="287" y2="342" stroke="#B7701A" stroke-width="2" stroke-dasharray="4 8"/>
+      <circle class="packet" cx="240" cy="342" r="3.5" fill="#B7701A" style="--d:47px; animation-delay:2s"/><g class="in" style="animation-delay:1.05s">
+      <rect x="291" y="318" width="196" height="48" rx="10" fill="#EFEBE3" stroke="#E7E2D8"/>
+      <text x="307" y="348" class="mono" font-size="12" fill="#6B655B">02</text>
+      <text x="335" y="348" class="sans" font-size="15" font-weight="600" fill="#1A1814">Econometrics</text>
+    </g><line x1="491" y1="342" x2="538" y2="342" stroke="#E7E2D8" stroke-width="2"/>
+      <line class="flowline" x1="491" y1="342" x2="538" y2="342" stroke="#B7701A" stroke-width="2" stroke-dasharray="4 8"/>
+      <circle class="packet" cx="491" cy="342" r="3.5" fill="#B7701A" style="--d:47px; animation-delay:2.7s"/><g class="in" style="animation-delay:1.2s">
+      <rect x="542" y="318" width="196" height="48" rx="10" fill="#EFEBE3" stroke="#E7E2D8"/>
+      <text x="558" y="348" class="mono" font-size="12" fill="#6B655B">03</text>
+      <text x="586" y="348" class="sans" font-size="15" font-weight="600" fill="#1A1814">ML models</text>
+    </g><line x1="742" y1="342" x2="789" y2="342" stroke="#E7E2D8" stroke-width="2"/>
+      <line class="flowline" x1="742" y1="342" x2="789" y2="342" stroke="#B7701A" stroke-width="2" stroke-dasharray="4 8"/>
+      <circle class="packet" cx="742" cy="342" r="3.5" fill="#B7701A" style="--d:47px; animation-delay:3.4s"/><g class="in" style="animation-delay:1.35s">
+      <rect x="793" y="318" width="196" height="48" rx="10" fill="#EFEBE3" stroke="#E7E2D8"/>
+      <text x="809" y="348" class="mono" font-size="12" fill="#6B655B">04</text>
+      <text x="837" y="348" class="sans" font-size="15" font-weight="600" fill="#1A1814">LLM agents</text>
+    </g><line x1="993" y1="342" x2="1040" y2="342" stroke="#E7E2D8" stroke-width="2"/>
+      <line class="flowline" x1="993" y1="342" x2="1040" y2="342" stroke="#B7701A" stroke-width="2" stroke-dasharray="4 8"/>
+      <circle class="packet" cx="993" cy="342" r="3.5" fill="#B7701A" style="--d:47px; animation-delay:4.1s"/><g class="in" style="animation-delay:1.5s">
+      <rect x="1044" y="318" width="196" height="48" rx="10" fill="#F6E7CF" stroke="#B7701A"/>
+      <text x="1060" y="348" class="mono" font-size="12" fill="#6B655B">05</text>
+      <text x="1088" y="348" class="sans" font-size="15" font-weight="600" fill="#1A1814">Enterprise</text>
+    </g>
+  <text x="1240" y="398" text-anchor="end" class="mono" font-size="12" fill="#6B655B">research → production</text>
+</svg>

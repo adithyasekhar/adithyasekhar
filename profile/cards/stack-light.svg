@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="178" viewBox="0 0 1280 178" role="img" aria-labelledby="t">
+<title id="t">Toolbox: Python, TypeScript, JavaScript, PyTorch, scikit-learn, XGBoost, Claude API, MCP, AWS SageMaker, BigQuery, Workday, Docker</title>
+<style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  .in { opacity: 0; animation: in .6s cubic-bezier(.2,.7,.2,1) forwards; }
+  @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .pop { opacity: 0; animation: pop .45s cubic-bezier(.2,.9,.3,1.3) forwards; } @keyframes pop { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+    .in, .pop, .grow, .type { opacity: 1 !important; transform: none !important; }
+    .packet { opacity: 0 !important; }
+  }
+</style>
+<rect x="0.5" y="0.5" width="1279" height="177" rx="14" fill="#FBFAF7" stroke="#E7E2D8"/>
+<text x="40" y="44" class="mono" font-size="13" letter-spacing="1.5" fill="#6B655B">TOOLBOX</text><g class="pop" style="animation-delay:0.1s; transform-origin:81.2px 87px">
+      <rect x="40" y="70" width="82.4" height="34" rx="8" fill="#EFEBE3" stroke="#E7E2D8"/>
+      <text x="81.2" y="92" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#1A1814">Python</text>
+    </g><g class="pop" style="animation-delay:0.16s; transform-origin:190.4px 87px">
+      <rect x="132.4" y="70" width="116.00000000000001" height="34" rx="8" fill="#EFEBE3" stroke="#E7E2D8"/>
+      <text x="190.4" y="92" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#1A1814">TypeScript</text>
+    </g><g class="pop" style="animation-delay:0.22s; transform-origin:316.40000000000003px 87px">
+      <rect x="258.40000000000003" y="70" width="116.00000000000001" height="34" rx="8" fill="#EFEBE3" stroke="#E7E2D8"/>
+      <text x="316.40000000000003" y="92" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#1A1814">JavaScript</text>
+    </g><g class="pop" style="animation-delay:0.28s; transform-origin:429.80000000000007px 87px">
+      <rect x="384.40000000000003" y="70" width="90.80000000000001" height="34" rx="8" fill="#EFEBE3" stroke="#E7E2D8"/>
+      <text x="429.80000000000007" y="92" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#1A1814">PyTorch</text>
+    </g><g class="pop" style="animation-delay:0.33999999999999997s; transform-origin:551.6px 87px">
+      <rect x="485.20000000000005" y="70" width="132.8" height="34" rx="8" fill="#EFEBE3" stroke="#E7E2D8"/>
+      <text x="551.6" y="92" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#1A1814">scikit-learn</text>
+    </g><g class="pop" style="animation-delay:0.4s; transform-origin:673.4px 87px">
+      <rect x="628" y="70" width="90.80000000000001" height="34" rx="8" fill="#EFEBE3" stroke="#E7E2D8"/>
+      <text x="673.4" y="92" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#1A1814">XGBoost</text>
+    </g><g class="pop" style="animation-delay:0.45999999999999996s; transform-origin:786.8px 87px">
+      <rect x="728.8" y="70" width="116.00000000000001" height="34" rx="8" fill="#EFEBE3" stroke="#E7E2D8"/>
+      <text x="786.8" y="92" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#1A1814">Claude API</text>
+    </g><g class="pop" style="animation-delay:0.52s; transform-origin:883.4px 87px">
+      <rect x="854.8" y="70" width="57.2" height="34" rx="8" fill="#EFEBE3" stroke="#E7E2D8"/>
+      <text x="883.4" y="92" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#1A1814">MCP</text>
+    </g><g class="pop" style="animation-delay:0.58s; transform-origin:992.6px 87px">
+      <rect x="922" y="70" width="141.20000000000002" height="34" rx="8" fill="#EFEBE3" stroke="#E7E2D8"/>
+      <text x="992.6" y="92" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#1A1814">AWS SageMaker</text>
+    </g><g class="pop" style="animation-delay:0.64s; transform-origin:1122.8px 87px">
+      <rect x="1073.2" y="70" width="99.2" height="34" rx="8" fill="#EFEBE3" stroke="#E7E2D8"/>
+      <text x="1122.8" y="92" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#1A1814">BigQuery</text>
+    </g><g class="pop" style="animation-delay:0.7s; transform-origin:85.4px 133px">
+      <rect x="40" y="116" width="90.80000000000001" height="34" rx="8" fill="#EFEBE3" stroke="#E7E2D8"/>
+      <text x="85.4" y="138" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#1A1814">Workday</text>
+    </g><g class="pop" style="animation-delay:0.7599999999999999s; transform-origin:182px 133px">
+      <rect x="140.8" y="116" width="82.4" height="34" rx="8" fill="#EFEBE3" stroke="#E7E2D8"/>
+      <text x="182" y="138" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#1A1814">Docker</text>
+    </g>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "username": "adithyasekhar",
+  "name": "Adithya S. Gummadi",
+  "role": "AI / ML PhD Researcher  ·  Enterprise HR Data & Workday Engineer",
+  "tagline": "I turn messy human data into models people can trust.",
+  "pipeline": ["Survey data", "Econometrics", "ML models", "LLM agents", "Enterprise"],
+  "now": [
+    ["whoami", "Adithya S. Gummadi"],
+    ["status", "PhD in IT (AI) · University of the Cumberlands"],
+    ["building", "MCP servers for enterprise HR data · LLM agents that stay auditable"],
+    ["published", "Discrete choice modeling, Economics Bulletin (2024)"],
+    ["background", "2+ years on enterprise HR data platforms: reporting, integrations"],
+    ["open_to", "AI · data science · research roles"]
+  ],
+  "stack": ["Python", "TypeScript", "JavaScript", "PyTorch", "scikit-learn", "XGBoost", "Claude API", "MCP", "AWS SageMaker", "BigQuery", "Workday", "Docker"],
+  "projects": [
+    { "repo": "workday-ai-command-center", "title": "Workday AI Command Center", "blurb": "Multi-LLM monitoring with model routing and AI governance controls.", "tags": ["LLM routing", "governance"] },
+    { "repo": "Workday-Monitor", "title": "Workday Monitor", "blurb": "Integration health monitor with Claude diagnostics and Teams alerts.", "tags": ["observability", "Claude"] },
+    { "repo": "orchestrate-migrate-mcp", "title": "Orchestrate Migrate MCP", "blurb": "Scores Workday Studio integrations for migration to Orchestrate.", "tags": ["MCP", "migration"] },
+    { "repo": "ai-job-agent", "title": "AI Job Agent", "blurb": "Desktop app that finds, scores and tracks AI jobs every 30 minutes.", "tags": ["agents", "Ollama"] }
+  ],
+  "links": [
+    { "label": "Portfolio", "url": "https://adithyasekhar.github.io/adithya-portfolio/" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/adithya-sekhar-gummadi-6802a821a/" },
+    { "label": "GitHub", "url": "https://github.com/adithyasekhar" }
+  ]
+}
