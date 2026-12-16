@@ -14,10 +14,12 @@
   ],
   "stack": ["Python", "TypeScript", "JavaScript", "PyTorch", "scikit-learn", "XGBoost", "Claude API", "MCP", "AWS SageMaker", "BigQuery", "Workday", "Docker"],
   "projects": [
-    { "repo": "workday-ai-command-center", "title": "Workday AI Command Center", "blurb": "Multi-LLM monitoring with model routing and AI governance controls.", "tags": ["LLM routing", "governance"] },
-    { "repo": "Workday-Monitor", "title": "Workday Monitor", "blurb": "Integration health monitor with Claude diagnostics and Teams alerts.", "tags": ["observability", "Claude"] },
+    { "repo": "lora-paper-reproduction", "title": "LoRA Paper Reproduction", "blurb": "Matches full fine-tuning on SST-2 while training 0.24% of weights.", "tags": ["LoRA", "ICLR 2022"] },
+    { "repo": "hospital-readmission-risk-aws", "title": "Readmission Risk on AWS", "blurb": "Fairness-audited XGBoost on 100k encounters, live on SageMaker.", "tags": ["SageMaker", "SHAP"] },
+    { "repo": "us-air-quality-forecasting-gcp", "title": "US Air Quality on GCP", "blurb": "1.7M EPA readings analysed; next-day PM2.5 forecasts in BigQuery.", "tags": ["BigQuery ML", "forecasting"] },
+    { "repo": "ai-job-agent", "title": "AI Job Agent", "blurb": "Desktop app that finds, scores and tracks AI jobs every 30 minutes.", "tags": ["agents", "Ollama"] },
     { "repo": "orchestrate-migrate-mcp", "title": "Orchestrate Migrate MCP", "blurb": "Scores Workday Studio integrations for migration to Orchestrate.", "tags": ["MCP", "migration"] },
-    { "repo": "ai-job-agent", "title": "AI Job Agent", "blurb": "Desktop app that finds, scores and tracks AI jobs every 30 minutes.", "tags": ["agents", "Ollama"] }
+    { "repo": "workday-ai-command-center", "title": "Workday AI Command Center", "blurb": "Multi-LLM monitoring with model routing and AI governance controls.", "tags": ["LLM routing", "governance"] }
   ],
   "links": [
     { "label": "Portfolio", "url": "https://adithyasekhar.github.io/adithya-portfolio/" },

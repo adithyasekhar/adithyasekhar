@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="630" height="178" viewBox="0 0 630 178" role="img" aria-labelledby="t">
-<title id="t">Workday Monitor: Integration health monitor with Claude diagnostics and Teams alerts.</title>
+<title id="t">Readmission Risk on AWS: Fairness-audited XGBoost on 100k encounters, live on SageMaker.</title>
 <style>
   .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
   .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -14,9 +14,9 @@
 </style>
 <rect x="0.5" y="0.5" width="629" height="177" rx="14" fill="#FBFAF7" stroke="#E7E2D8"/>
 
-  <text x="28" y="48" class="sans in" font-size="21" font-weight="700" fill="#1A1814" style="animation-delay:0.2s">Workday Monitor</text>
+  <text x="28" y="48" class="sans in" font-size="21" font-weight="700" fill="#1A1814" style="animation-delay:0.2s">Readmission Risk on AWS</text>
   <text x="602" y="48" text-anchor="end" class="sans" font-size="20" fill="#B7701A">↗</text>
-  <text x="28" y="82" class="sans in" font-size="15" fill="#6B655B" style="animation-delay:0.30000000000000004s">Integration health monitor with Claude diagnostics and Teams alerts.</text><circle cx="34" cy="131" r="6" fill="#3572A5"/><text x="46" y="136" class="sans" font-size="14" fill="#1A1814">Python</text><text x="111.04" y="136" class="sans" font-size="14" fill="#6B655B">★ 1</text><rect x="152.56" y="119" width="115.16" height="24" rx="12" fill="#F6E7CF"/>
-    <text x="210.14" y="136" text-anchor="middle" class="mono" font-size="12" fill="#B7701A">observability</text><rect x="275.72" y="119" width="63.92" height="24" rx="12" fill="#F6E7CF"/>
-    <text x="307.68" y="136" text-anchor="middle" class="mono" font-size="12" fill="#B7701A">Claude</text>
+  <text x="28" y="82" class="sans in" font-size="15" fill="#6B655B" style="animation-delay:0.30000000000000004s">Fairness-audited XGBoost on 100k encounters, live on SageMaker.</text><circle cx="34" cy="131" r="6" fill="#3572A5"/><text x="46" y="136" class="sans" font-size="14" fill="#1A1814">Python</text><rect x="111.04" y="119" width="85.88" height="24" rx="12" fill="#F6E7CF"/>
+    <text x="153.98000000000002" y="136" text-anchor="middle" class="mono" font-size="12" fill="#B7701A">SageMaker</text><rect x="204.92000000000002" y="119" width="49.28" height="24" rx="12" fill="#F6E7CF"/>
+    <text x="229.56" y="136" text-anchor="middle" class="mono" font-size="12" fill="#B7701A">SHAP</text>
 </svg>
