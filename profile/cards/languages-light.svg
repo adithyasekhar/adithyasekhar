@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="630" height="300" viewBox="0 0 630 300" role="img" aria-labelledby="t">
-<title id="t">Languages: JavaScript 46.4%, Python 38.1%, HTML 13.8%, CSS 1.5%, Shell 0.1%, Dockerfile 0.0%</title>
+<title id="t">Languages: JavaScript 44.4%, Python 40.8%, HTML 13.2%, CSS 1.5%, Shell 0.1%, Dockerfile 0.1%</title>
 <style>
   .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
   .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -13,24 +13,24 @@
   }
 </style>
 <rect x="0.5" y="0.5" width="629" height="299" rx="14" fill="#FBFAF7" stroke="#E7E2D8"/>
-<text x="32" y="44" class="mono" font-size="13" letter-spacing="1.5" fill="#6B655B">LANGUAGES</text><clipPath id="bar"><rect x="32" y="70" width="566" height="16" rx="8"/></clipPath><g clip-path="url(#bar)"><rect class="seg" x="32" y="70" width="263.3760192301356" height="16" fill="#f1e05a" style="animation-delay:0.15s; transform-origin:32px 78px"/><rect class="seg" x="294.8760192301356" y="70" width="216.2377022320884" height="16" fill="#3572A5" style="animation-delay:0.25s; transform-origin:294.8760192301356px 78px"/><rect class="seg" x="510.613721462224" y="70" width="78.47393655907372" height="16" fill="#e34c26" style="animation-delay:0.35s; transform-origin:510.613721462224px 78px"/><rect class="seg" x="588.5876580212978" y="70" width="9.211790167484544" height="16" fill="#663399" style="animation-delay:0.45000000000000007s; transform-origin:588.5876580212978px 78px"/><rect class="seg" x="597.2994481887823" y="70" width="0.9195750955674341" height="16" fill="#89e051" style="animation-delay:0.55s; transform-origin:597.2994481887823px 78px"/><rect class="seg" x="597.7190232843498" y="70" width="0.7809767156502637" height="16" fill="#384d54" style="animation-delay:0.65s; transform-origin:597.7190232843498px 78px"/></g><g class="in" style="animation-delay:0.4s">
+<text x="32" y="44" class="mono" font-size="13" letter-spacing="1.5" fill="#6B655B">LANGUAGES</text><clipPath id="bar"><rect x="32" y="70" width="566" height="16" rx="8"/></clipPath><g clip-path="url(#bar)"><rect class="seg" x="32" y="70" width="252.01695147380505" height="16" fill="#f1e05a" style="animation-delay:0.15s; transform-origin:32px 78px"/><rect class="seg" x="283.5169514738051" y="70" width="231.27924596218523" height="16" fill="#3572A5" style="animation-delay:0.25s; transform-origin:283.5169514738051px 78px"/><rect class="seg" x="514.2961974359903" y="70" width="75.10462492997854" height="16" fill="#e34c26" style="animation-delay:0.35s; transform-origin:514.2961974359903px 78px"/><rect class="seg" x="588.9008223659688" y="70" width="8.83534725313579" height="16" fill="#663399" style="animation-delay:0.45000000000000007s; transform-origin:588.9008223659688px 78px"/><rect class="seg" x="597.2361696191045" y="70" width="0.9014449445046742" height="16" fill="#89e051" style="animation-delay:0.55s; transform-origin:597.2361696191045px 78px"/><rect class="seg" x="597.6376145636092" y="70" width="0.8623854363907058" height="16" fill="#384d54" style="animation-delay:0.65s; transform-origin:597.6376145636092px 78px"/></g><g class="in" style="animation-delay:0.4s">
       <circle cx="38" cy="117" r="6" fill="#f1e05a"/>
       <text x="54" y="122" class="sans" font-size="15" fill="#1A1814">JavaScript</text>
       <rect x="180" y="114" width="350" height="6" rx="3" fill="#EFEBE3"/>
       <rect x="180" y="114" width="350" height="6" rx="3" fill="#f1e05a"/>
-      <text x="598" y="122" text-anchor="end" class="mono" font-size="14" fill="#6B655B">46.4%</text>
+      <text x="598" y="122" text-anchor="end" class="mono" font-size="14" fill="#6B655B">44.4%</text>
     </g><g class="in" style="animation-delay:0.48000000000000004s">
       <circle cx="38" cy="143" r="6" fill="#3572A5"/>
       <text x="54" y="148" class="sans" font-size="15" fill="#1A1814">Python</text>
       <rect x="180" y="140" width="350" height="6" rx="3" fill="#EFEBE3"/>
-      <rect x="180" y="140" width="287.23881319553556" height="6" rx="3" fill="#3572A5"/>
-      <text x="598" y="148" text-anchor="end" class="mono" font-size="14" fill="#6B655B">38.1%</text>
+      <rect x="180" y="140" width="321.1423151142047" height="6" rx="3" fill="#3572A5"/>
+      <text x="598" y="148" text-anchor="end" class="mono" font-size="14" fill="#6B655B">40.8%</text>
     </g><g class="in" style="animation-delay:0.56s">
       <circle cx="38" cy="169" r="6" fill="#e34c26"/>
       <text x="54" y="174" class="sans" font-size="15" fill="#1A1814">HTML</text>
       <rect x="180" y="166" width="350" height="6" rx="3" fill="#EFEBE3"/>
       <rect x="180" y="166" width="103.81653631092122" height="6" rx="3" fill="#e34c26"/>
-      <text x="598" y="174" text-anchor="end" class="mono" font-size="14" fill="#6B655B">13.8%</text>
+      <text x="598" y="174" text-anchor="end" class="mono" font-size="14" fill="#6B655B">13.2%</text>
     </g><g class="in" style="animation-delay:0.64s">
       <circle cx="38" cy="195" r="6" fill="#663399"/>
       <text x="54" y="200" class="sans" font-size="15" fill="#1A1814">CSS</text>
@@ -48,6 +48,6 @@
       <text x="54" y="252" class="sans" font-size="15" fill="#1A1814">Dockerfile</text>
       <rect x="180" y="244" width="350" height="6" rx="3" fill="#EFEBE3"/>
       <rect x="180" y="244" width="3" height="6" rx="3" fill="#384d54"/>
-      <text x="598" y="252" text-anchor="end" class="mono" font-size="14" fill="#6B655B">0.0%</text>
+      <text x="598" y="252" text-anchor="end" class="mono" font-size="14" fill="#6B655B">0.1%</text>
     </g><text x="32" y="282" class="sans" font-size="12" fill="#6B655B">By code size across public, non-fork repos</text>
 </svg>
