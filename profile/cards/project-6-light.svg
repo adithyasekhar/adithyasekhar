@@ -16,7 +16,7 @@
 
   <text x="28" y="48" class="sans in" font-size="21" font-weight="700" fill="#1A1814" style="animation-delay:0.6s">Workday AI Command Center</text>
   <text x="602" y="48" text-anchor="end" class="sans" font-size="20" fill="#B7701A">↗</text>
-  <text x="28" y="82" class="sans in" font-size="15" fill="#6B655B" style="animation-delay:0.7s">Multi-LLM monitoring with model routing and AI governance controls.</text><circle cx="34" cy="131" r="6" fill="#3572A5"/><text x="46" y="136" class="sans" font-size="14" fill="#1A1814">Python</text><text x="111.04" y="136" class="sans" font-size="14" fill="#6B655B">★ 3</text><rect x="152.56" y="119" width="100.52" height="24" rx="12" fill="#F6E7CF"/>
+  <text x="28" y="82" class="sans in" font-size="15" fill="#6B655B" style="animation-delay:0.7s">Multi-LLM monitoring with model routing and AI governance controls.</text><circle cx="34" cy="131" r="6" fill="#3572A5"/><text x="46" y="136" class="sans" font-size="14" fill="#1A1814">Python</text><text x="111.04" y="136" class="sans" font-size="14" fill="#6B655B">★ 2</text><rect x="152.56" y="119" width="100.52" height="24" rx="12" fill="#F6E7CF"/>
     <text x="202.82" y="136" text-anchor="middle" class="mono" font-size="12" fill="#B7701A">LLM routing</text><rect x="261.08" y="119" width="93.2" height="24" rx="12" fill="#F6E7CF"/>
     <text x="307.68" y="136" text-anchor="middle" class="mono" font-size="12" fill="#B7701A">governance</text>
 </svg>
