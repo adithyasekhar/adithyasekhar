@@ -21,6 +21,6 @@
 
 <a href="https://adithyasekhar.github.io/adithya-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" alt="Portfolio" width="32%"></picture></a> <a href="https://www.linkedin.com/in/adithya-sekhar-gummadi-6802a821a/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" alt="LinkedIn" width="32%"></picture></a> <a href="https://github.com/adithyasekhar"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" alt="GitHub" width="32%"></picture></a>
 
-<sub>Numbers refresh daily from the GitHub API · last update Dec 24, 2026</sub>
+<sub>Numbers refresh daily from the GitHub API · last update Dec 25, 2026</sub>
 
 </div>
